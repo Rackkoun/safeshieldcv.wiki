@@ -9,5 +9,6 @@ SafeShieldCV is a proactive industrial safety solution designed to automate PPE 
 
 In high-risk environments, human oversight is often inconsistent. SafeShieldCV provides 24/7 vigilance, ensuring that helmet, vest, and glove violations are caught and reported instantly to maintain a zero-incident culture.
 
-## Showcase 
-[![Demo](https://github.com/Rackkoun/safeshieldcv/blob/develop/notebooks/exports/ppe_detection_output_01.mp4)]
+## Showcase
+
+[![Watch the PPE Detection Demo](https://github.com/Rackkoun/safeshieldcv/raw/develop/notebooks/exports/ppe_detection_output_01.png)](https://github.com/Rackkoun/safeshieldcv/raw/develop/notebooks/exports/ppe_detection_output_01.mp4)
