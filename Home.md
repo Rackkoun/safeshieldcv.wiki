@@ -56,15 +56,14 @@ Week 2: Model optimization, video inference, violation detection
 Week 3: NLP integration, end-to-end system completion
 Week 4: Documentation, presentation, and final demo
 
-<html><head></head><body>
-Phase | Focus | Key Deliverable
--- | -- | --
+-------| ------| ----------------
+Phase  | Focus | Key Deliverable
+------ | ----- | ----------------
 Week 1 | Foundation | Dataset cleaning & baseline model training
 Week 2 | Core Logic | Video inference pipeline & violation triggers
 Week 3 | Intelligence | Ollama integration & report generation
 Week 4 | Finalization | System optimization & final demo
 
-</body></html>
 
 ## ⚠️ Limitations & Future Work
 * **Occlusion:** Heavy machinery or scaffolding can still obscure workers; future iterations will use multi-camera fusion.
