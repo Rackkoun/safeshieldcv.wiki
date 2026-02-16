@@ -51,11 +51,6 @@ To prevent false positives caused by momentary occlusions, we implemented **Temp
 Raw violation logs are not easily interpretable by safety managers. **Ollama** is used as a locally deployed LLM to convert these logs into concise, human-readable safety reports, ensuring data privacy and low latency.
 
 ## 🗓️ Project Timeline & Milestones
-Week 1: Problem definition, dataset analysis, baseline model
-Week 2: Model optimization, video inference, violation detection
-Week 3: NLP integration, end-to-end system completion
-Week 4: Documentation, presentation, and final demo
-
 
 Phase  | Focus | Key Deliverable
 ------ | ----- | ----------------
@@ -63,7 +58,6 @@ Week 1 | Foundation | Dataset cleaning & baseline model training
 Week 2 | Core Logic | Video inference pipeline & violation triggers
 Week 3 | Intelligence | Ollama integration & report generation
 Week 4 | Finalization | System optimization & final demo
-
 
 ## ⚠️ Limitations & Future Work
 * **Occlusion:** Heavy machinery or scaffolding can still obscure workers; future iterations will use multi-camera fusion.
