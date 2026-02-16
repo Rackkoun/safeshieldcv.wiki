@@ -56,7 +56,7 @@ Week 2: Model optimization, video inference, violation detection
 Week 3: NLP integration, end-to-end system completion
 Week 4: Documentation, presentation, and final demo
 
--------| ------| ----------------
+
 Phase  | Focus | Key Deliverable
 ------ | ----- | ----------------
 Week 1 | Foundation | Dataset cleaning & baseline model training
