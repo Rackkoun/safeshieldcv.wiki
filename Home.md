@@ -69,9 +69,9 @@ Week 4 | Finalization | System optimization & final demo
 ## ⚠️ Limitations & Future Work
 * **Occlusion:** Heavy machinery or scaffolding can still obscure workers; future iterations will use multi-camera fusion.
 
-*** Expanded Scope:** Plans to include footwear, harness detection, and restricted-zone entry alerts.
+* **Expanded Scope:** Plans to include footwear, harness detection, and restricted-zone entry alerts.
 
-*** Edge Deployment:** Optimizing the pipeline for NVIDIA Jetson or similar edge devices for on-site processing.
+* **Edge Deployment:** Optimizing the pipeline for NVIDIA Jetson or similar edge devices for on-site processing.
 
 ## 🏁 Conclusion
 **SafeShieldCV** demonstrates a powerful synergy between Computer Vision and Large Language Models. By automating the "watchdog" role, this system allows safety officers to focus on high-level risk mitigation rather than manual checking, ultimately fostering a culture of accountability and safety on the job site.
