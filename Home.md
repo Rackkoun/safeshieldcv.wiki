@@ -47,7 +47,7 @@ Using Transfer Learning, the model was fine-tuned to recognize the specific text
 ## 🔍 PPE Violation Detection Logic
 To prevent false positives caused by momentary occlusions, we implemented **Temporal Filtering**. A violation is only logged if the system detects a lack of PPE over a sustained sequence of frames ($X$ frames). This ensures the logs remain clean and credible for safety managers.
 
-## 🤖 NLP & LLM Integration (Ollama)
+## 🤖 LLM Integration (Ollama)
 Raw violation logs are not easily interpretable by safety managers. **Ollama** is used as a locally deployed LLM to convert these logs into concise, human-readable safety reports, ensuring data privacy and low latency.
 
 ## 🗓️ Project Timeline & Milestones
