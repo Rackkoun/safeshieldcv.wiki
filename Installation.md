@@ -73,7 +73,7 @@ Please refer to the [Backend Configuration] page for detailed instructions.
 
 Once everything is configured, you can run:
 
-- [[Frontend.md]] 
-- [[Backend.md]]
+- [[Frontend]] 
+- [[Backend]]
 
 > **_Tip_**: The UI can be launched without the backend server running, but we recommend starting the backend first for full functionality.

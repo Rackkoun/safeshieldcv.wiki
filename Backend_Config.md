@@ -148,4 +148,4 @@ ollama pull llama3:8b   # if not already downloaded
 ollama serve
 ```
 
-2. Run the backend (see [[Backend.md]] and check the logs for successful connections to the database and Ollama.
+2. Run the backend (see [[Backend]] and check the logs for successful connections to the database and Ollama.

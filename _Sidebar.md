@@ -4,7 +4,7 @@
 
 ## Getting Started
 - [[Installation]]
-- [[Backend_Config|Configuration]]
+- [[Backend_Config]]
 
 ## System Design
 - [[Architecture]]
