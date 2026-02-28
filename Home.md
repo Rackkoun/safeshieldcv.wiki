@@ -15,10 +15,10 @@ SafeShieldCV (SSCV) is a proactive industrial safety solution designed to automa
 
 ## Documentation
 
-- [Installation](./Installation.md)
-- [Architecture](./Architecture.md)
-- [Frontend](./Frontend.md)
-- [Backend](./Backend.md)
+- [[Installation]]
+- [[Architecture]]
+- [[Frontend]]
+- [[Backend]]
 
 ---
 
@@ -26,7 +26,12 @@ SafeShieldCV (SSCV) is a proactive industrial safety solution designed to automa
 
 See the full architecture diagram:
 
-[SSCV System Architecture page](./Architecture.md)
+[[Architecture]]
+
+
+## Support
+
+- [[Troubleshooting]]
 
 ## Showcase 
 

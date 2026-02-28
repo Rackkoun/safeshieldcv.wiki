@@ -18,4 +18,4 @@ All required dependencies are installed
 
 If you encounter issues, see:
 
-[Troubleshooting](./Troubleshooting.md)
+[[Troubleshooting]]

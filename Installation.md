@@ -69,11 +69,11 @@ For `Git-bash` CLI :
 ## 3. Database and configuration
 
 Before launching the application, you must set up the PostgreSQL database and configuration files.
-Please refer to the [Backend Configuration](./Backend_Config.md) page for detailed instructions.
+Please refer to the [Backend Configuration] page for detailed instructions.
 
 Once everything is configured, you can run:
 
-- [SSCV frontend script](./Frontend.md) 
-- [SSCV Backend script](./Backend.md).
+- [[Frontend.md]] 
+- [[Backend.md]]
 
 > **_Tip_**: The UI can be launched without the backend server running, but we recommend starting the backend first for full functionality.
