@@ -8,7 +8,7 @@ python frontend/run.py
 
 If you start the frontend before the backend, an information message will appear in the UI: `Backend offline`.
 
-See [[Troubleshouting]] for instructions on resolving this.
+See [[Troubleshooting]] for instructions on resolving this.
 
 ![backend offline on start](./sscv_docs_images/sscv_app_dashboard_no_backend_onstart.png)
 
